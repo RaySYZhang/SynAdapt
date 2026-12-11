@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "SynAdapt: Quad-Adaptive Multimodal Learning for Cross-Cohort Anticancer Drug Synergy Prediction"
+message: "If you use SynAdapt or its benchmark evidence in your research, please cite this repository."
+type: software
+authors:
+  - alias: "RaySYZhang"
+repository-code: "https://github.com/RaySYZhang/SynAdapt"
+license: MIT
+keywords:
+  - drug-synergy-prediction
+  - multimodal-learning
+  - out-of-distribution-generalization
+  - precision-oncology
+  - deep-learning
