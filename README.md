@@ -18,7 +18,7 @@ Anticancer drug combination screening cohorts vary dramatically in drug diversit
 4. **Adapt 4 — Cohort-Quality Adaptation (`CohortProfile`)**: Computes zero-tuning closed-form priors ($\lambda_{\text{aux}}, \beta_0$) directly from cohort drug count ($n_d$) and mask rate ($r_u$) to stabilize sparse cohorts without manual hyperparameter sweeps.
 
 <p align="center">
-  <img src="figures/Fig2_SynAdapt_Architecture.png" alt="SynAdapt Quad-Adaptive Architecture" width="96%">
+  <img src="figures/Fig2_SynAdapt_Architecture.jpg" alt="SynAdapt Quad-Adaptive Architecture" width="96%">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Anticancer drug combination screening cohorts vary dramatically in drug diversit
 - **Actionable Pharmacological Utility**: Outperforms baselines on **82/91 (90.1%)** unseen cancer cell lines, achieves up to **26.7×** Top-1% wet-lab enrichment on DrugComb (91.1% hit rate), and supports uncertainty-guided selective abstention.
 
 <p align="center">
-  <img src="figures/Fig1_Experimental_Pipeline.png" alt="SynAdapt Experimental Pipeline" width="96%">
+  <img src="figures/Fig1_Experimental_Pipeline.jpg" alt="SynAdapt Experimental Pipeline" width="96%">
 </p>
 
 ---
