@@ -1,0 +1,5 @@
+stage,projection,fisher_ratio,knn_purity,silhouette
+Stage 1: Raw Input,t-SNE,0.0171,0.5997,0.0122
+Stage 2: Modality Adapt.,t-SNE,0.0532,0.6364,0.0403
+Stage 3: Bilinear FiLM,t-SNE,0.0615,0.6523,0.0549
+Stage 4: Final GEGLU,t-SNE,0.4456,0.67,0.1629

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Secrets & local configs
+.env
+*.env
+model/config.json
+
+# Large outputs, checkpoints & caches
+outputs/
+results/
+cache/
+models/
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

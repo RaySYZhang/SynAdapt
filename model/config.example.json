@@ -1,0 +1,81 @@
+{
+  "project": "SynAdapt",
+  "version": "1.0.0",
+  "python": "python3",
+  "molformer": "./models/MoLFormer-XL-both-10pct",
+  "molformer_cache": "./cache/molformer",
+  "output": "./outputs/synadapt",
+  "seeds": [
+    42,
+    123,
+    3407
+  ],
+  "fast_probe_seeds": [
+    42
+  ],
+  "training": {
+    "base_width": 2048,
+    "base_lr": 0.0001,
+    "base_epochs": 300,
+    "base_patience": 40,
+    "base_batch_size": 512,
+    "res_hidden": 128,
+    "res_lr": 0.0005,
+    "res_weight_decay": 0.0002,
+    "res_epochs": 120,
+    "res_patience": 20,
+    "res_batch_size": 512,
+    "min_batch_size": 64,
+    "n_members": 3,
+    "cell_rank_weight": 0.1,
+    "global_rank_weight": 0.05,
+    "llm_l2_weight": 0.005,
+    "cold_start_drug_prob": 0.0
+  },
+  "smoke": {
+    "base_width": 128,
+    "base_epochs": 3,
+    "base_patience": 2,
+    "res_hidden": 32,
+    "res_epochs": 3,
+    "res_patience": 2,
+    "n_members": 2
+  },
+  "selection": {
+    "alpha_grid": [
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "min_ap_gain": 0.0005,
+    "max_seed_ap_drop": 0.005,
+    "max_auroc_drop": 0.001,
+    "min_subgroup_count": 20,
+    "sparse_double_damp": 0.5,
+    "min_loe_fraction": 0.75
+  },
+  "datasets": [
+    {
+      "name": "almanac_cosmic",
+      "data": "./data/benchmarks/almanac_cosmic",
+      "expected_splits": 10,
+      "reuse_base_search_roots": []
+    },
+    {
+      "name": "oneil_cosmic",
+      "data": "./data/benchmarks/oneil_cosmic",
+      "expected_splits": 10,
+      "reuse_base_search_roots": []
+    },
+    {
+      "name": "drugcomb",
+      "data": "./data/benchmarks/drugcomb",
+      "expected_splits": 6,
+      "reuse_base_search_roots": []
+    }
+  ]
+}

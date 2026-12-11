@@ -1,0 +1,3 @@
+dataset,n_context_dependent_pairs,mean_synadapt_pair_auroc,mean_base_pair_auroc,mean_delta_auroc,mean_synadapt_pair_ap,mean_base_pair_ap,mean_delta_ap,pct_pairs_synadapt_wins_ap
+ALMANAC-COSMIC,1095,0.4991,0.4945,0.0046,0.2641,0.2586,0.0055,0.5014
+ONEIL-COSMIC,221,0.4774,0.4873,-0.0099,0.271,0.2792,-0.0083,0.3937
